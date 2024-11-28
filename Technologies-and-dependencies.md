@@ -1,7 +1,3 @@
-Here's the **Technologies and Dependencies** section formatted for **GitHub Wiki**:
-
----
-
 # **Technologies and Dependencies**
 
 ## **Technologies Used**
@@ -44,7 +40,3 @@ Here's the **Technologies and Dependencies** section formatted for **GitHub Wiki
 
 - Current environment is development-focused using SQLite as the database.
 - Future development environment setups will be documented as they are implemented.
-
----
-
-This section now clearly outlines the technologies, libraries, and dependency management for your project. Let me know if you'd like to add anything or proceed to the next section, such as **Installation and Setup**!
