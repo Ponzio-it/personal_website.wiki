@@ -60,5 +60,4 @@ This project follows specific coding standards and best practices to ensure main
     - [[WAVE Accessibility Tool](https://wave.webaim.org/)](https://wave.webaim.org/)
 - **CSS**:
   - Test responsiveness and cross-browser compatibility with:
-    - [[BrowserStack](https://www.browserstack.com/)](https://www.browserstack.com/)
     - Built-in browser developer tools.
