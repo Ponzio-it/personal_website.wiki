@@ -45,8 +45,8 @@ portfolio/             # Main application directory
    - **JavaScript**: Adds interactivity and dynamic behavior.
    - **Images**: Assets used in the frontend.
 
-6. **`tests.py`**:
-   - Includes unit tests to ensure the reliability of the application.
+6. **`tests**:
+   - Includes tests to ensure the reliability of the application.
 
 ---
 
