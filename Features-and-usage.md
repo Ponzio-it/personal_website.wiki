@@ -72,12 +72,3 @@ The **Personal Portfolio Website** offers a variety of interactive features for 
    - Filter posts by topic to focus on areas of interest.
 
 ---
-
-## **Screenshots**
-*Add screenshots or images of key features here, if available. Example:*
-
-1. **Experiences Page with Filters**  
-   ![Experiences Page](path/to/screenshot1.png)
-
-2. **Projects Page with Folder View**  
-   ![Projects Page](path/to/screenshot2.png)
